@@ -10,7 +10,7 @@ from my_project.review.route.review_routes import review_bp
 from my_project.installation.route.installation_routes import installation_bp
 from my_project.country.route.country_routes import country_bp
 
-app = Flask(__name__)
+app = Flask(__name__ )
 CORS(app)
 
 # --- Swagger Config ---
